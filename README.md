@@ -46,6 +46,7 @@ ssh -i ~/.ssh/ansible_key -p 2222 ansible@localhost
 
 Ожидаемый результат: вы должны попасть в bash контейнера без ввода пароля.
 
+<img width="970" height="453" alt="image" src="https://github.com/user-attachments/assets/b4222219-2201-4240-8f60-d0c1846bdfe8" />
 
 
 Выход из контейнера:
